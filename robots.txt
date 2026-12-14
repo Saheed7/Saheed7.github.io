@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://saheed7.github.io/sitemap.xml

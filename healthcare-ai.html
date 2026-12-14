@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Healthcare AI | Kayode Yakub Saheed</title>
+<meta name="claude:search" content="A personal portfolio website for a machine learning and AI engineer, with pages for about, services, case studies, writing and research. It is a clean, light, multi-page site with a teal accent, project cards, credentials and a contact band. Similar to a developer or data scientist portfolio.">
+<meta name="description" content="Kayode Yakub Saheed builds healthcare AI: grounded clinical RAG, medical imaging, clinical-trial auditing, quality monitoring and multi-omics, with HIPAA and GDPR controls.">
+<meta name="author" content="Kayode Yakub Saheed">
+<link rel="canonical" href="https://saheed7.github.io/healthcare-ai.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Healthcare AI | Kayode Yakub Saheed">
+<meta property="og:description" content="Kayode Yakub Saheed builds healthcare AI: grounded clinical RAG, medical imaging, clinical-trial auditing, quality monitoring and multi-omics, with HIPAA and GDPR controls.">
+<meta property="og:url" content="https://saheed7.github.io/healthcare-ai.html">
+<meta property="og:image" content="https://saheed7.github.io/assets/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,600;112,700;112,800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><i>KYS</i>Kayode Yakub Saheed</a>
+    <button class="navbtn" type="button" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    <nav class="links" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="work.html">Work</a><a href="writing.html">Writing</a><a href="research.html">Research</a></nav>
+  </div>
+</header>
+<main>
+
+<section class="band phero">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">Home</a> / Healthcare AI</div>
+    <h1>Healthcare AI that clinicians can check</h1>
+    <p class="lead">I build machine learning and generative AI for clinical, research and hospital operations teams: grounded clinical question answering, medical imaging, clinical-trial auditing, quality monitoring and multi-omics discovery. HIPAA and GDPR controls are designed in from the first sprint, and every result is tested against labelled data before anyone relies on it.</p>
+    <div class="btns">
+      <a class="btn solid" href="mailto:kayodesaheed@gmail.com">Email me</a>
+      <a class="btn" href="#projects">See the projects</a>
+      <a class="btn" href="https://github.com/Saheed7">GitHub</a>
+    </div>
+  </div>
+</section>
+<section class="band deep"><div class="wrap"><div class="outs"><div><b>96.9%</b><span class="what">Retrieval hit rate at k=4</span><span class="src">Medical AI RAG System, with 90% of out-of-corpus questions refused</span></div><div><b>97.95%</b><span class="what">Validation accuracy on kidney CT</span><span class="src">VGG16 classifier across about 12,400 scans</span></div><div><b>14%</b><span class="what">Fewer 30-day readmissions supported</span><span class="src">SPC monitoring across 80,000 patients</span></div></div></div></section>
+<section class="band">
+  <div class="wrap">
+    <div class="sec-head"><h2>What I bring to your team</h2></div>
+    <ul class="incl"><li>Clinical RAG that answers only from approved sources, cites the page, and refuses when the evidence is missing</li><li>Medical imaging models with transfer learning, experiment tracking and a deployable API</li><li>Outcome analytics on EHR-structured data (Epic EHR and Epic Cosmos schemas): readmissions, complications, length of stay</li><li>Statistical process control and risk-adjusted metrics built with physicians and quality officers</li><li>De-identification, access control, validation logs and HIPAA and GDPR documentation</li><li>Clinician-in-the-loop evaluation: labelled sets, inter-annotator agreement, pre-registered held-out tests</li><li>Clinical-trial and pharmacovigilance data: ClinicalTrials.gov, PubMed, openFDA FAERS, PRR and ROR signals</li><li>Research in explainable, fair and equitable healthcare AI, among the top 2% most cited</li></ul>
+  </div>
+</section>
+<section class="band alt" id="projects">
+  <div class="wrap">
+    <div class="sec-head"><h2>Relevant projects</h2></div>
+    <div class="grid g3"><article class="card proj"><h3>Medical AI RAG System</h3><div class="label">Grounded answers with page-level citations</div><p>A RAG service that answers medical questions only from an indexed reference corpus, returns page-level citations with every answer, and refuses when the corpus has no answer. Built end to end: ingestion, FAISS retrieval, grounded generation, a hardened container, security scanning, CI on GitHub Actions, CD on Jenkins to a private AWS ECR, and a live demo.</p><div class="metrics"><div><b>96.9%</b><span>Hit rate at k=4</span></div><div><b>0.807</b><span>MRR at k=4</span></div><div><b>90%</b><span>Out-of-corpus questions refused</span></div><div><b>0</b><span>High or critical CVEs</span></div></div><ul class="stack"><li>LangChain</li><li>FAISS</li><li>Llama 3.1 8B</li><li>FastAPI</li><li>Gradio</li><li>Docker</li><li>Jenkins</li><li>Trivy</li><li>AWS ECR / S3</li></ul><div class="plinks"><a href="https://github.com/Saheed7/medical-ai-rag-system">Code</a><a href="https://huggingface.co/spaces/Kayodenet/medical-ai-rag-system">Live demo</a></div></article><article class="card proj"><h3>TrialSentinel</h3><div class="label">Multi-agent auditing of clinical-trial transparency</div><p>Triangulates ClinicalTrials.gov, PubMed and openFDA adverse-event data to surface unreported trial results and post-market safety signals. Deterministic rules decide what can be verified, LLM agents reason only where rules cannot, and every claim must cite its evidence. A layered verifier was evaluated on a pre-registered held-out test of 242 labelled claims.</p><div class="metrics"><div><b>4.2%</b><span>Unsupported claims reaching output, from 12.4%</span></div><div><b>3.6x</b><span>Trial-to-paper link recall vs registry only</span></div><div><b>0.98</b><span>Inter-annotator agreement (kappa)</span></div></div><ul class="stack"><li>Python</li><li>Async API clients</li><li>LangGraph</li><li>LLM judge</li><li>Pharmacovigilance statistics</li><li>gitleaks</li></ul><div class="plinks"><a href="https://github.com/Saheed7/trialsentinel">Code</a></div></article><article class="card proj"><h3>Kidney Tumor Detection System</h3><div class="label">Computer vision with MLOps</div><p>Classifies kidney CT scans as cyst, normal, stone or tumour using VGG16 transfer learning, inside a production MLOps pipeline: config-driven training, MLflow experiment tracking on DagsHub, a FastAPI and Gradio service, Docker, and automated CI/CD to AWS ECR and EC2.</p><div class="metrics"><div><b>97.95%</b><span>Validation accuracy</span></div><div><b>97.18%</b><span>Macro F1</span></div><div><b>12.4K</b><span>CT images, 4 classes</span></div></div><ul class="stack"><li>TensorFlow</li><li>VGG16</li><li>MLflow</li><li>DagsHub</li><li>FastAPI</li><li>Docker</li><li>GitHub Actions</li><li>AWS ECR / EC2</li></ul><div class="plinks"><a href="https://github.com/Saheed7/VGG16-Based-Kidney-Tumor-Detection-System">Code</a></div></article><article class="card proj"><h3>Clinical Outcomes and Quality Monitoring with SPC</h3><div class="label">Statistical process control analytics</div><p>Designed and deployed an automated statistical process control workflow in Python and SQL across 80,000 patients, structured to Epic EHR and Epic Cosmos schemas, to monitor hospital-acquired complications, 30-day readmissions and length of stay. Partnered with physicians and quality officers on risk-adjusted metrics and Power BI dashboards that catch process drift early, with full HIPAA-compliant documentation and validation logs.</p><div class="metrics"><div><b>14%</b><span>Fewer readmissions supported</span></div><div><b>80,000</b><span>Patients monitored</span></div></div><ul class="stack"><li>Python</li><li>SQL</li><li>Power BI</li><li>Epic EHR schemas</li><li>SPC</li></ul></article><article class="card proj"><h3>MedIQ Insights</h3><div class="label">Clinical decision support</div><p>A HIPAA-compliant generative AI platform for hospitals that analyses patient history, lab reports and symptoms through hybrid agentic RAG to support clinical decisions.</p><ul class="stack"><li>Claude</li><li>Vertex AI</li><li>Weaviate</li></ul></article><article class="card proj"><h3>Healthcare Assistant with Appointment Booking</h3><div class="label">Generative AI for patients and doctors</div><p>A health assistant on Gemini 1.5 Pro, RAG and LangChain that gives doctors and patients medical information, symptom guidance, treatment options and preventive advice. It guides a patient from greeting to specialty choice, specialist match, date and time, review and confirmation, handles free-form language, redirects off-topic messages, never double-books a doctor, and saves every booking with a unique ID.</p><ul class="stack"><li>Gemini 1.5 Pro</li><li>RAG</li><li>LangChain</li></ul></article><article class="card proj"><h3>Privacy-Preserving Generative AI for Biomimetic Active Design</h3><div class="label">Generative molecular design</div><p>Architected a graph-based generative AI and diffusion pipeline in PyTorch, trained on 250K curated molecular structures, to design new biomimetic actives optimised at once for target affinity, low cytotoxicity and biodegradability. Trained multi-task structure-activity models with SHAP explainability and safety guardrails.</p><div class="metrics"><div><b>38%</b><span>Higher in silico hit enrichment</span></div><div><b>30%</b><span>Lower in vitro screening cost</span></div></div><ul class="stack"><li>PyTorch</li><li>Graph generative models</li><li>Diffusion</li><li>SHAP</li></ul></article><article class="card proj"><h3>HIPAA / GDPR-Compliant Multi-Omics Atlas</h3><div class="label">Cutaneous barrier and inflammation pathways</div><p>Built a secure, cloud-native multi-omics pipeline harmonising 180K bulk and single-cell RNA-seq, spatial transcriptomics and proteomics profiles under strict HIPAA and GDPR access controls and de-identification. Developed graph neural network models of skin barrier integrity and oxidative stress resilience.</p><div class="metrics"><div><b>8</b><span>Novel molecular targets identified</span></div><div><b>70%</b><span>Concordance in ex vivo assays</span></div></div><ul class="stack"><li>GCP</li><li>Python</li><li>R / Bioconductor</li><li>Graph neural networks</li></ul></article><article class="card proj"><h3>AI Compliance Copilot</h3><div class="label">Regulatory QA</div><p>Parses regulatory reports and checks them against GDPR, HIPAA and SOC 2 requirements, flagging risks, redacting PII and drafting gap summaries for compliance reviewers.</p><ul class="stack"><li>LangChain</li><li>OpenSearch</li><li>AWS Bedrock</li></ul></article></div>
+    <a class="ghline" href="https://github.com/Saheed7"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>See the code on GitHub: github.com/Saheed7</a>
+  </div>
+</section>
+<section class="band"><div class="wrap cta" style="grid-template-columns:minmax(0,1fr) auto">
+  <div><h2>Research behind the work</h2><p class="lead">My research thrust in explainable and equitable AI for healthcare covers clinical-trial investigation, medical imaging explainability, bias mitigation and responsible deployment.</p></div>
+  <div class="btns" style="margin:0"><a class="btn solid" href="research.html">Research</a><a class="btn" href="https://scholar.google.com/citations?user=faYh6iIAAAAJ&amp;hl=en">Google Scholar</a></div>
+</div></section>
+
+<section class="band deep" id="contact">
+  <div class="wrap cta">
+    <div>
+      <h2>Building AI for patients, clinicians or life sciences?</h2>
+      <p class="lead mute" style="color:#b9d3d5">I am open to Machine Learning Engineer, AI Engineer and Applied Scientist roles in healthcare, MedTech and life sciences..</p>
+    </div>
+    <ul class="contact">
+      <li><a href="mailto:kayodesaheed@gmail.com">Email <span>kayodesaheed@gmail.com</span></a></li>
+      <li><a href="https://github.com/Saheed7">GitHub <span>github.com/Saheed7</span></a></li>
+      <li><a href="https://medium.com/@kayodesaheed">Medium <span>medium.com/@kayodesaheed</span></a></li>
+      <li><a href="https://scholar.google.com/citations?user=faYh6iIAAAAJ&amp;hl=en">Google Scholar <span>Publications and citations</span></a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div>&copy; <span id="year">2026</span> Kayode Yakub Saheed. Machine Learning and AI Engineer.</div>
+    <nav aria-label="Footer">
+      <a href="https://github.com/Saheed7">GitHub</a>
+      <a href="https://medium.com/@kayodesaheed">Medium</a>
+      <a href="https://scholar.google.com/citations?user=faYh6iIAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="healthcare-ai.html">Healthcare AI</a>
+      <a href="fintech-ai.html">FinTech and Insurance AI</a>
+      <a href="mailto:kayodesaheed@gmail.com">kayodesaheed@gmail.com</a>
+    </nav>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
